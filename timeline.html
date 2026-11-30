@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student website about famous inventors, inventions, timelines and scientific discoveries.">
+  <title>Timeline | Famous Inventions &amp; Discoveries</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="container topline">
+    <div class="brand">🔬 Famous Inventions &amp; Discoveries</div>
+    <p class="tagline">Inventors • Inventions • Timelines • Scientific Contributions</p>
+  </div>
+  <nav aria-label="Main navigation">
+    <div class="container nav-inner">
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="inventors.html">Inventors</a>
+        <a href="inventions.html">Inventions</a>
+        <a href="timeline.html">Timeline</a>
+        <a href="discoveries.html">Discoveries</a>
+        <a href="feedback.html">Feedback</a>
+      </div>
+      <button class="theme-btn" id="themeToggle" type="button">☾ Dark mode</button>
+    </div>
+  </nav>
+</header>
+
+<main><div class="container">
+
+<section class="page-heading"><p class="eyebrow">A journey through time</p><h1>Inventions and Discoveries Timeline</h1><p>Selected milestones are arranged from earlier to later dates. Use the field selector to view a topic.</p></section>
+<div class="toolbar">
+  <label for="timelineFilter" style="margin:0;align-self:center">Show field:</label>
+  <select id="timelineFilter" aria-label="Filter timeline" style="max-width:240px">
+    <option value="all">All fields</option><option value="communication">Communication</option><option value="transport">Transport</option><option value="science">Science</option><option value="computing">Computing</option>
+  </select>
+</div>
+<div class="timeline" id="timelineList">
+  <article class="event" data-field="communication"><strong>c. 1450 — Printing in Europe</strong><p>Movable-type printing associated with Johannes Gutenberg helped increase the production of books.</p></article>
+  <article class="event" data-field="science"><strong>1543 — Heliocentric model published</strong><p>Nicolaus Copernicus published a work presenting a Sun-centred model of the planetary system.</p></article>
+  <article class="event" data-field="science"><strong>1687 — Laws of motion and universal gravitation</strong><p>Isaac Newton published <em>Principia</em>, presenting influential laws of motion and universal gravitation.</p></article>
+  <article class="event" data-field="communication"><strong>1876 — Telephone patent</strong><p>Alexander Graham Bell received a United States patent for the telephone.</p></article>
+  <article class="event" data-field="transport"><strong>1903 — First sustained, controlled, powered flight</strong><p>The Wright brothers achieved powered flight at Kitty Hawk, North Carolina.</p></article>
+  <article class="event" data-field="computing"><strong>1940s — Electronic computers developed</strong><p>Large electronic digital computers were developed, marking an important stage in modern computing.</p></article>
+  <article class="event" data-field="computing"><strong>1989 — Proposal for the World Wide Web</strong><p>Tim Berners-Lee proposed a system for sharing information over the internet; the web became publicly available in the early 1990s.</p></article>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const filter = document.getElementById("timelineFilter");
+  if (filter) filter.addEventListener("change", () => {
+    document.querySelectorAll("#timelineList .event").forEach(event => {
+      event.hidden = filter.value !== "all" && event.dataset.field !== filter.value;
+    });
+  });
+});
+</script>
+
+</div></main>
+
+<footer><div class="container">
+  <p><strong>Famous Inventions and Discoveries Website</strong></p>
+  <p>Web Technology Lab (34261107) | B.Tech CST, I Year, I Semester</p>
+  <p class="small" style="color:#dbe5ff">Student: DHEERAJ MUCHHALA | Enrollment No.: 42 BTTC26O1042</p>
+  <p class="small" style="color:#dbe5ff">© <span id="currentYear"></span> Academic project</p>
+</div></footer>
+
+</body>
+</html>

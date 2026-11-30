@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventions>
+  <invention>
+    <name>Printing press with movable type in Europe</name>
+    <contributor>Johannes Gutenberg</contributor>
+    <period>c. 1450</period>
+    <field>Communication</field>
+    <contribution>Helped make printed books and information more widely available.</contribution>
+  </invention>
+  <invention>
+    <name>Telephone</name>
+    <contributor>Alexander Graham Bell</contributor>
+    <period>1876</period>
+    <field>Communication</field>
+    <contribution>Enabled speech to be transmitted electrically over distance.</contribution>
+  </invention>
+  <invention>
+    <name>Powered airplane</name>
+    <contributor>Orville and Wilbur Wright</contributor>
+    <period>1903</period>
+    <field>Transport</field>
+    <contribution>Demonstrated sustained, controlled, powered flight.</contribution>
+  </invention>
+  <invention>
+    <name>World Wide Web</name>
+    <contributor>Tim Berners-Lee</contributor>
+    <period>1989 to 1991</period>
+    <field>Computing</field>
+    <contribution>Provided a system for linking and accessing information over the internet.</contribution>
+  </invention>
+</inventions>
